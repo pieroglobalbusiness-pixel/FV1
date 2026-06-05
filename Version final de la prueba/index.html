@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="dark scroll-smooth" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Solcito Fashion | Premium Streetwear</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#7d7a78",
+                        "tertiary-fixed": "#e6e1df",
+                        "primary": "#c9c6c5",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#31312d",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "on-tertiary": "#32302f",
+                        "on-secondary": "#23304d",
+                        "on-secondary-fixed": "#0d1b37",
+                        "on-primary-fixed": "#1c1b1b",
+                        "background": "#131410",
+                        "surface-variant": "#353531",
+                        "outline-variant": "#444748",
+                        "surface-bright": "#3a3935",
+                        "surface-container": "#20201c",
+                        "tertiary-container": "#0e0d0c",
+                        "on-secondary-fixed-variant": "#3a4665",
+                        "primary-fixed": "#e5e2e1",
+                        "surface": "#131410",
+                        "outline": "#8e9192",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#5f5e5e",
+                        "on-secondary-container": "#a8b5d9",
+                        "tertiary": "#cac6c3",
+                        "on-primary-container": "#7c7a7a",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "surface-container-highest": "#353531",
+                        "secondary-container": "#3a4665",
+                        "surface-container-lowest": "#0e0e0b",
+                        "primary-container": "#0d0d0d",
+                        "on-primary": "#313030",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-surface-variant": "#c4c7c7",
+                        "surface-container-high": "#2a2a26",
+                        "on-background": "#e5e2dc",
+                        "on-surface": "#e5e2dc",
+                        "secondary-fixed-dim": "#b9c6eb",
+                        "surface-tint": "#c9c6c5",
+                        "on-error-container": "#ffdad6",
+                        "surface-dim": "#131410",
+                        "on-primary-fixed-variant": "#474646",
+                        "tertiary-fixed-dim": "#cac6c3",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "inverse-surface": "#e5e2dc",
+                        "surface-container-low": "#1c1c18",
+                        "secondary": "#b9c6eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "grid-gutter": "20px",
+                        "base": "8px",
+                        "grid-margin": "40px",
+                        "section-gap-mobile": "80px",
+                        "section-gap-desktop": "160px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Bebas Neue"],
+                        "body-lg": ["DM Sans"],
+                        "label-sm": ["DM Sans"],
+                        "headline-md": ["Bebas Neue"],
+                        "price-md": ["DM Sans"],
+                        "headline-lg-mobile": ["Bebas Neue"],
+                        "headline-lg": ["Bebas Neue"],
+                        "body-md": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["120px", { "lineHeight": "100%", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "100%", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "120%", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "price-md": ["16px", { "lineHeight": "100%", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["48px", { "lineHeight": "110%", "letterSpacing": "0.08em", "fontWeight": "700" }],
+                        "headline-lg": ["64px", { "lineHeight": "110%", "letterSpacing": "0.08em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "160%", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ticker-animation { animation: ticker 20s linear infinite; }
+        @keyframes ticker {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .reveal-on-scroll { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal-on-scroll.visible { opacity: 1; transform: translateY(0); }
+        .hover-crossfade .img-secondary { opacity: 0; transition: opacity 0.4s ease; }
+        .hover-crossfade:hover .img-secondary { opacity: 1; }
+        .hover-crossfade:hover .img-primary { opacity: 0; }
+        
+        /* Strict sharp corners */
+        * { border-radius: 0 !important; }
+        
+        /* Custom Gold/Midnight overrides referencing the prompt */
+        .bg-gold { background-color: #D4A017; }
+        .text-gold { color: #D4A017; }
+        .border-gold { border-color: #D4A017; }
+        .bg-midnight { background-color: #1A2744; }
+        .bg-charcoal { background-color: #0D0D0D; }
+        .bg-ivory { background-color: #F7F4EE; }
+        .text-ivory { color: #F7F4EE; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen antialiased selection:bg-[#D4A017] selection:text-black">
+<!-- 1. ANNOUNCEMENT BAR -->
+<div class="bg-gold w-full overflow-hidden h-10 flex items-center fixed top-0 z-[60]">
+<div class="whitespace-nowrap ticker-animation font-label-sm text-[#0D0D0D] uppercase">
+            ENVÍO GRATIS POR COMPRAS MAYORES A S/499 ✦ NUEVA COLECCIÓN DISPONIBLE AHORA ✦ ENVÍO GRATIS POR COMPRAS MAYORES A S/499 ✦ NUEVA COLECCIÓN DISPONIBLE AHORA ✦
+        </div>
+</div>
+<!-- 2. NAVBAR (Shared Component Mapping) -->
+<header class="bg-background/80 backdrop-blur-xl text-on-background fixed top-10 w-full z-50 border-b border-[#D4A017]/30 flex justify-between items-center px-10 py-6 mx-auto transition-all duration-300" id="navbar">
+<div class="flex flex-col">
+<span class="font-display-xl text-[48px] tracking-tighter text-on-background leading-none">SOLCITO</span>
+<span class="font-label-sm text-gold tracking-widest leading-none mt-1">FASHION</span>
+</div>
+<nav class="hidden md:flex gap-8 font-body-md uppercase tracking-widest">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#" target="_blank" rel="noopener noreferrer">SHOP</a>
+<a class="text-primary font-bold border-b-2 border-[#D4A017] pb-1" href="#" target="_blank" rel="noopener noreferrer">COLLECTIONS</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#" target="_blank" rel="noopener noreferrer">EDITORIAL</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#" target="_blank" rel="noopener noreferrer">ARCHIVE</a>
+</nav>
+<div class="flex gap-6">
+<button class="hover:text-primary transition-all duration-300"><span class="material-symbols-outlined">search</span></button>
+<button class="hover:text-primary transition-all duration-300"><span class="material-symbols-outlined">person</span></button>
+<button class="hover:text-primary transition-all duration-300"><span class="material-symbols-outlined">shopping_bag</span></button>
+</div>
+</header>
+<!-- 3. HERO SLIDER -->
+<section class="h-screen w-full relative mt-10">
+<div class="absolute inset-0 bg-charcoal">
+<img alt="Hero Image" class="w-full h-full object-cover opacity-60" data-alt="A dark, moody cinematic photograph of a diverse group of young adults wearing avant-garde high-end streetwear. The setting is a dimly lit, brutalist concrete urban alleyway at night. High contrast lighting highlights the textures of the fabrics, dominated by deep blacks, crisp whites, and subtle golden hour rim lights. The aesthetic is gritty yet highly sophisticated, resembling a premium digital lookbook for a rebel streetwear brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMBjWZXbayEi0BZGJY8QjGjWq7OjfCzYBJKWU7XitXETv7ugG5rkXUEr_MOY04aeJNz_6vmClkBtk9OwpoBa8tsEEJbX70bl5aQMqKbLb4RmukilibBZt6kh-vTVXyUu4gGpSnjgO5Ayb_dFUGuexSjxAYGVAQY5L3W0DxoCBFS-gwu3vDxiyawG4kPa19UhIdTzoDHDhffPeACotnNCr74MOuAxfmT2JFdBR5a1aaP4PdIAkgdDqWcDpM_B6ybJ9UhANOBDsLcO8G">
+</div>
+<div class="absolute inset-0 flex flex-col justify-center px-grid-margin md:px-20 z-10">
+<span class="font-label-sm text-gold uppercase tracking-widest mb-4">— NUEVA COLECCIÓN 2026</span>
+<h1 class="font-display-xl text-display-xl text-on-background uppercase max-w-4xl leading-[0.85] mb-8">
+                DAILY<br>UNIFORM<br>DROP
+            </h1>
+<a class="inline-flex items-center justify-center bg-[#D4A017] text-[#0D0D0D] font-label-sm px-8 py-4 w-max hover:bg-ivory transition-colors" href="#">
+                VER COLECCIÓN <span class="material-symbols-outlined ml-2 text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- 4. IMPACT STRIP -->
+<div class="bg-gold w-full py-6 overflow-hidden flex items-center border-y border-[#D4A017]">
+<div class="whitespace-nowrap ticker-animation font-headline-md text-[#0D0D0D] uppercase tracking-widest">
+            STREETWEAR CON IDENTIDAD ✦ DISEÑO ✦ CULTURA ✦ ACTITUD ✦ STREETWEAR CON IDENTIDAD ✦ DISEÑO ✦ CULTURA ✦ ACTITUD ✦
+        </div>
+</div>
+<!-- 5. SECTION "NUEVA COLECCIÓN" -->
+<section class="bg-charcoal py-section-gap-desktop px-grid-margin reveal-on-scroll visible">
+<div class="mb-16">
+<span class="font-label-sm text-gold uppercase tracking-widest block mb-4">— TEMPORADA 2026</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background uppercase">NUEVA COLECCIÓN</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter">
+<!-- Product Card 1 -->
+<div class="group relative bg-[#1F1F1F] p-4 flex flex-col hover-crossfade">
+<div class="absolute top-6 left-6 z-10 bg-gold text-[#0D0D0D] font-label-sm px-2 py-1">OFERTA</div>
+<div class="relative aspect-[3/4] mb-4 overflow-hidden bg-surface">
+<img alt="Product" class="img-primary absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A studio shot of a black oversized streetwear hoodie with subtle metallic gold typography. The background is a stark, minimal dark gray canvas. Soft, directional light highlights the heavy, premium cotton texture. The mood is modern, authoritative, and strictly minimalist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk1_nsR6lXOH19FqzdPlrZgq6uv6gqsDFOn-SV0dud8hWG5I6KxtWY0dlUDtp-gNzBg28AOZzSbsz8mq_EZjMws8vOj77edEqCx3xODbuXZzwDPcHr19L27hzSBrA9-t2ZWo5K3wwGM8u9f5hOrlgk1-6wVv-HEMR0ZeCy8ZnNgG5qrykthCnB4XuJtfzSPb1AakFbSN5F65OSX_yn_0G7ogTRLRVqjVIwmADatB9bYLcyQscYmfbRdE_mLSQq_EeDqRgeps9OfeXf">
+<img alt="Product detail" class="img-secondary absolute inset-0 w-full h-full object-cover" data-alt="A close-up lifestyle shot of the same black oversized streetwear hoodie being worn by a model in a dimly lit urban setting. The focus is on the intricate stitching and the subtle golden logo detailing near the hem. The lighting is cinematic, enhancing the sophisticated rebel aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi_hidhvH8ujHZefaBPBYvbebpIeB72NpN9ZL0i2_vht_NgfbwOYqm3CvK0b78uarCKCh2wzspDXWUUpG_Rf8wmimTa3on1ycOqEuIzzXvlI82MWJqIh7C8UKzczmRSrI_ZBcbLgqOFzeiXPqdNPuXf2QNmoFXl2bxKys2xDMNzGPhp-YUKbzvktaKMTwUpfsguCz3Vq9Pv6qhuhchCntaSfiaCsnr6r5RnshjznXDUHlVEdK-ptjamJsKH6SyWfA6NVqGpGXAwYbC">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-transparent border border-gold text-gold font-label-sm px-6 py-3 hover:bg-gold hover:text-black transition-colors">QUICK VIEW</button>
+</div>
+</div>
+<h3 class="font-headline-md text-[24px] uppercase text-on-background mb-2">OBSIDIAN HOODIE</h3>
+<p class="font-price-md text-gold">S/ 249.00 <span class="text-outline-variant line-through ml-2 text-sm">S/ 299.00</span></p>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative bg-[#1F1F1F] p-4 flex flex-col hover-crossfade">
+<div class="relative aspect-[3/4] mb-4 overflow-hidden bg-surface">
+<img alt="Product" class="img-primary absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, flat-lay studio shot of dark charcoal cargo pants with structural, architectural pocket designs. The background is pure black to emphasize the silhouette. The lighting is crisp and precise, casting sharp, defined shadows that highlight the garment's technical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq6XkHuyRsxFs-VsuUhbdFr0NG0Lqx4WPwVfU4NdDA3x7dsaE_Tkd1Xs_1tf7VJBp3zvhxN4muTv-ox4OyyVchactMg75lsJjkwBLBfQj_loLHCs3rEyf72HreK8SjSvKPmi5qLttmUJz2Vvr10m0RWFdvyzN2qzOAXL2TY3H0l1Shr_ByqTytkTYCf7lfhO20dZBarFFuhDrew2AcKkLm2s4JHsf2R77nZNn02hDhx3zBYquxqbgBz0Dcozzaj9C0mC_p8EazDNk5">
+<img alt="Product detail" class="img-secondary absolute inset-0 w-full h-full object-cover" data-alt="A lifestyle shot of the dark charcoal cargo pants worn by a model walking confidently through a brutalist concrete plaza at dusk. The deep shadows and cool blue-gray tones of the concrete contrast with the stark, technical design of the pants, reinforcing a premium urban vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFyp4J0bTKaWa93qXvNCyIT1-riRXVEoGvo1Q7jxNlEynYKT2E7IkMJdDAw_Z23tbTgp5_yzn5J-jlMELpiWd03gEgvg_9Gf7knuRHTbNroR-jmjLdtgQu8c2XQXuQT6wOD3pRHQZoYwFUumWsNUIZmJiIW5TCVca6jkewqzdO5fAjpQpjc3EiyJRsu3pPAjdasGJAL21HTdzUHOTLXlxPFpjukCVB30ATQIhFKSnj01KJIRaJrWb0b31_lc_8Vjl8KSayzFiZ0hbE">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-transparent border border-gold text-gold font-label-sm px-6 py-3 hover:bg-gold hover:text-black transition-colors">QUICK VIEW</button>
+</div>
+</div>
+<h3 class="font-headline-md text-[24px] uppercase text-on-background mb-2">TACTICAL CARGO</h3>
+<p class="font-price-md text-on-background">S/ 320.00</p>
+</div>
+<!-- Generate 2 more similar cards to fill the 4 cols grid for visual balance -->
+<!-- Product Card 3 -->
+<div class="group relative bg-[#1F1F1F] p-4 flex flex-col hover-crossfade hidden md:flex">
+<div class="relative aspect-[3/4] mb-4 overflow-hidden bg-surface">
+<img alt="Product" class="img-primary absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A studio shot of a heavy-weight, off-white oversized t-shirt with a stark, abstract black graphic print on the front. It rests against a dark, moody background. The high-key lighting creates a sophisticated contrast, reflecting a minimalist, premium gallery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9KujVRIJMsrL0RsIAti1b0wiDjmsBnAZPjYdirnhslbTGyJauwz5ymtRcax-LFeEhiTBj8y5gVVJAG1o7GoksTgM8Lc72R7l3wv0TSHMMJgyWBqUgP8fNZItCDUpbX0Lsm-PYiaGs_YFj1YvHWfcFhbRKN88Phbp7cMBvcy1y-d7eiV3P5mmD-RGIx6d2iPd2RuOUMo7-06DEJZU_JIA6vIM3FGB9fCzlnkfpIhGMvjnrGCGn7B4t0B5WF7TE5f2C-KuKW_RiEzb2">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-transparent border border-gold text-gold font-label-sm px-6 py-3 hover:bg-gold hover:text-black transition-colors">QUICK VIEW</button>
+</div>
+</div>
+<h3 class="font-headline-md text-[24px] uppercase text-on-background mb-2">GHOST TEE</h3>
+<p class="font-price-md text-on-background">S/ 140.00</p>
+</div>
+<!-- Product Card 4 -->
+<div class="group relative bg-[#1F1F1F] p-4 flex flex-col hover-crossfade hidden md:flex">
+<div class="relative aspect-[3/4] mb-4 overflow-hidden bg-surface">
+<img alt="Product" class="img-primary absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sharp, detailed photograph of a premium black denim jacket with subtle gold hardware. The garment is isolated against a midnight blue background, lit with precision to reveal the rugged texture of the denim. The look is authoritative, tailored, and strictly urban." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_oY19qYeurX03vWd_9mmTxrx1OoJY19wHUoJuviFpircwO_pnr93X4HBwV-xdcGqFcMKaklquLUu36G-k5cvdamImcjJfD4gUwmXNyV-hFHlLYLfsoikWIi_YvWUMiqopG_iDUpFbyDgiwjX802zdCrJd1QtotNNO0IFkwq812Mbv1LIj57ZXDXmN_wn1qTfJxWQmr4htu4JL_r4Nj3StcVMKxnkQdNwwl-sLT-fjVkAVV4UwNr8mzvd5GvvKHcUr-kcpn8qRa2-2">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-transparent border border-gold text-gold font-label-sm px-6 py-3 hover:bg-gold hover:text-black transition-colors">QUICK VIEW</button>
+</div>
+</div>
+<h3 class="font-headline-md text-[24px] uppercase text-on-background mb-2">MIDNIGHT DENIM</h3>
+<p class="font-price-md text-on-background">S/ 450.00</p>
+</div>
+</div>
+</section>
+<!-- 13. NEWSLETTER -->
+<section class="bg-gold py-20 px-grid-margin reveal-on-scroll visible">
+<div class="max-w-2xl mx-auto text-center">
+<h2 class="font-headline-lg text-[#0D0D0D] uppercase mb-4">ÚNETE AL CULTO</h2>
+<p class="font-body-md text-[#0D0D0D] mb-8">Acceso anticipado a drops, descuentos exclusivos y editorial streetwear.</p>
+<form class="flex flex-col md:flex-row gap-4 justify-center">
+<input class="bg-ivory border border-[#0D0D0D] text-[#0D0D0D] px-6 py-4 font-label-sm w-full md:w-96 focus:outline-none focus:ring-1 focus:ring-[#0D0D0D] placeholder-[#0D0D0D]/50" placeholder="TU EMAIL AQUÍ" type="email">
+<button class="bg-[#0D0D0D] text-gold px-8 py-4 font-label-sm hover:bg-[#1F1F1F] transition-colors uppercase" type="submit">SUSCRIBIRSE</button>
+</form>
+</div>
+</section>
+<!-- 14. FOOTER (Shared Component Mapping) -->
+<footer class="bg-surface-container-lowest text-on-surface border-t border-secondary-container w-full reveal-on-scroll visible">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter px-10 py-20 w-full">
+<div class="col-span-1 md:col-span-2">
+<span class="font-display-xl text-headline-lg text-[#D4A017] mb-6 block leading-none">SOLCITO FASHION</span>
+<p class="font-body-md text-on-surface-variant max-w-sm mb-8">Streetwear premium desde Latinoamérica para el mundo. Diseño, cultura y actitud en cada prenda.</p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-[#D4A017] uppercase tracking-widest mb-2">AYUDA</h4>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#">SHIPPING &amp; RETURNS</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#">CONTACT</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-[#D4A017] uppercase tracking-widest mb-2">LEGAL</h4>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#">PRIVACY POLICY</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-[#D4A017] transition-colors" href="#">TERMS OF SERVICE</a>
+</div>
+</div>
+<div class="border-t border-[#1F1F1F] px-10 py-6 text-center">
+<p class="font-label-sm text-on-surface-variant tracking-widest uppercase">© 2024 SOLCITO FASHION. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<script>
+        // Reveal elements on scroll
+        const revealElements = document.querySelectorAll('.reveal-on-scroll');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Navbar blur effect on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-background/95', 'shadow-lg');
+                navbar.classList.remove('bg-background/80');
+            } else {
+                navbar.classList.add('bg-background/80');
+                navbar.classList.remove('bg-background/95', 'shadow-lg');
+            }
+        });
+    </script>
+
+
+</body></html>
